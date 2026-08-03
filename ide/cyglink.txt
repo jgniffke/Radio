@@ -1,0 +1,12 @@
+"C:\Users\chrobert\Desktop\ExampleCode\main.obj",
+"C:\Users\chrobert\Desktop\ExampleCode\io2w_aux.obj",
+"C:\Users\chrobert\Desktop\ExampleCode\si477x_low.obj",
+"C:\Users\chrobert\Desktop\ExampleCode\FMRXrds.obj",
+"C:\Users\chrobert\Desktop\ExampleCode\si477xFMRX.obj",
+"C:\Users\chrobert\Desktop\ExampleCode\FMRXtest.obj",
+"C:\Users\chrobert\Desktop\ExampleCode\io2w.obj",
+"C:\Users\chrobert\Desktop\ExampleCode\FMRXautoseek.obj",
+"C:\Users\chrobert\Desktop\ExampleCode\STARTUP.obj",
+"C:\Users\chrobert\Desktop\ExampleCode\AMRXtest.obj",
+"C:\Users\chrobert\Desktop\ExampleCode\AMRXautoseek.obj",
+"C:\Users\chrobert\Desktop\ExampleCode\si477xAMRX.obj"  TO "C:\Users\chrobert\Desktop\ExampleCode\example" RS(256) PL(68) PW(78) 
